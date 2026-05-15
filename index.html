@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aesthetic Form Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-wrapper">
+    <div class="form-card">
+      <h2>Sign Up</h2>
+      <p class="form-desc">Create your account to access premium features and stay connected.</p>
+      
+      <form id="myForm">
+        <label>Name</label>
+        <input type="text" id="name" required>
+        <small id="nameError" class="error"></small>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+        <small id="emailError" class="error"></small>
+
+        <label>Password</label>
+        <input type="password" id="password" required>
+        <div id="strengthMeter"></div>
+        <small id="strengthText"></small>
+        <small id="passwordError" class="error"></small>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword" required>
+        <small id="confirmError" class="error"></small>
+
+        <label>Bio</label>
+        <textarea id="bio" maxlength="150"></textarea>
+        <small id="bioCount">0/150</small>
+
+        <label>Phone</label>
+        <input type="tel" id="phone">
+
+        <label>Gender</label>
+        <select id="gender">
+          <option value="">Select</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Other</option>
+        </select>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
